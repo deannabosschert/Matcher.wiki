@@ -2,6 +2,7 @@
 
 ## &#128203; Project
 * [Concept](https://github.com/deannabosschert/Matcher/wiki/Concept)
+* [Research](https://github.com/deannabosschert/Matcher/wiki/Research-datingsites)
 * [Workflow](https://github.com/deannabosschert/Matcher/wiki/Workflow)
 * [Code conventions](https://github.com/deannabosschert/Matcher/wiki/Code-conventions)
 * [Code reviews](https://github.com/deannabosschert/Matcher/wiki/Code-reviews)
