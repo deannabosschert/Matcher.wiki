@@ -1,5 +1,3 @@
-// nog even de taal veranderen naar 'wij'
-
 # Workflow
 Shoutout naar [Kris](https://github.com/kriskuiper) voor het erin krijgen van zo'n chille workflow
 
