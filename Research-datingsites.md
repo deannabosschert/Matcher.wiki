@@ -1,7 +1,10 @@
-RESEARCH
+# RESEARCH
 bron: F. (2016). Online Dating. Online Dating. https://drive.google.com/file/d/1tqPqvQ7Bz6laP8iokPjxkvLk_Y8pAztx/view
 
-General
+
+RESEARCH
+
+## General
 Algorithms on dating sites will provide an easy first step most people wouldn’t just take in real life. However, they won’t guarantee a happily ever-after.
 
 Are long-term relations predictable? Current studies on dating sites are based on decades-old research. Research that e.g. concludes how quick you’ll be able to know if two people are compatible enough for a serious, long-term relationship. The results of these researches make clear that there a multiple variables that define this. If dating sites use (some of) these variables in their matching system they can also provide more fitting success stories.
@@ -12,7 +15,7 @@ The results show how many relationships go wrong, but with an example too small;
 
 Most dating sites aren’t even interested in this. They just want to match people and need their data to get the success rates as high as possible.
 
-Will the relationship last or not?
+## Will the relationship last or not?
 
 There are around three basic classes that influence if a relationship will last or lose:
 Individual characteristics: attitude, history, values and background.
@@ -28,7 +31,7 @@ Furthermore, location wil (of course) also play a big role. The closer two peopl
 
 
 
-A brief history
+## A brief history
 
 Dating through computer-based matching as we now know, started in 1959.
 It was a bit like the current ‘married at first sight’ and, as stated, via computer matching known as gen.1.
@@ -43,12 +46,12 @@ Right now, we’re considered to be in gen.3 in which we also bring GPS and the 
 It appears to be that newspaper-adverts still exist but I do like to believe those are only for the skeptical.
 
 
-Stigma of online dating
+## Stigma of online dating
 Initially, people found online dating kind of ‘dirty’ and a bit ashaming. ‘Online dating services are only used by nerds, psycho’s, desperate people’  was a common thought. Especially the higher educated held this opinion. After more and more people were introduced to this new kind of dating they became more enthusiastic.
 
 Due to changes in the society this growth only grew exponentially. This actually made online dating a bit mainstream. In 2005, 37% of the internet users was active in online dating. This changed the dating environment permanently; the matching process not so much but definitely the process of getting to know each other.
 
-The matching
+## The matching
 The dating services themselves are quite varied. However, there is a main guide; it begins with the user looking up information online about multiple dating sites and it ends with them having a relationship with another user of that website. 
 
 In real life, there are a few possibilities to meet other people:
@@ -58,7 +61,7 @@ Going on a blind date
 
 This a bit different than what our guide in online dating says. However, the interest do overlap. Users that are on the internet and are single, of course have the highest chances to date online. In real life, being open for dating and having to actually meet someone in person first also brings out lots of ‘unattractive’ potential matches. Online datingsites do help eliminating those.
 
-Dating sites do this by:
+### Dating sites do this by:
 Deciding how user’s profiles will be presented to potential partners
 Self-selection
 Alghoritmic selection
@@ -82,20 +85,26 @@ False interpretations are possible; is the online profile representative of how 
 Online chatting at first is usually less awkward than initially meeting face to face
 If there’s loads of ‘competitors’ visible on the site, the user may be scared off.
 
-Dating service
+## Dating service
 The usual dating site offers three services:
-Access
+
+### Access
 Too much offers can bring down the amount of valuable users; too much possibilities to go through may decrease interest (may be interesting to only show a maximum amount of matches?)
 Do profiles even contain the essentials of a person?
-Communication
+
+### Communication
 Can intimacy spark through messaging? (at least, it can’t be replaced by interaction solely)
 People lie easier online
 A real spark has take place in real life before starting a long-lasting romantic relationship
-Matching
+### Matching
 The difference between a partner you have a romantic spark with and one you can/want to have a long-lasting relationship with,  lies in different approaches
 The amount of information about yourself online may increase the chances of ending up in a lasting relationship loads.
 
-Last but not least;
+#### Last but not least;
 People expect to be matched with others they have mutual interests with. This does mean their conversations will usually just be about the things they have in common.
 Does this also mean they don’t want to date someone they only match, let’s say, less than 50% with when it comes to that?
+
+
+
+
 
