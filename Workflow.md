@@ -5,7 +5,6 @@ Shoutout naar [Kris](https://github.com/kriskuiper) voor het erin krijgen van zo
 Handig om to-do's overzichtelijk en up-to-date online te hebben.
 Hebben een [project board](https://github.com/deannabosschert/Matcher/projects) aangemaakt binnen deze repo zodat we een beetje in de gaten kunnen houden waar we staan en dat we geen dingen vergeten zonder 't te documenteren.
 
-![screenshot of our project board](https://github.com/deannabosschert/Matcher/blob/trunk/assets/img/project_board_select.png)
 ![screenshot of our project board](https://github.com/deannabosschert/Matcher/blob/trunk/assets/img/project_board.png)
 
 
