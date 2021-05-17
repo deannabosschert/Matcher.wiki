@@ -4,6 +4,8 @@ In deze wiki kun je het volgende vinden:
 Ons concept voor dit project is beschreven en uitgewerkt in de pagina's hieronder.
 In deze wiki hebben wij onze werkwijze uitgeschreven en uitgelegd.  Ook hebben we een code reviews gedaan, waarvoor we Pull Requests hebben gereviewd alvorens te mergen.
 * [Concept](https://github.com/deannabosschert/Matcher/wiki/Concept)
+* [Research](https://github.com/deannabosschert/Matcher/wiki/Research-datingsites)
+* [User requirement list](https://github.com/deannabosschert/Matcher/wiki/User-Requirement-List)
 * [Workflow](https://github.com/deannabosschert/Matcher/wiki/Workflow)
 * [Peer reviews](https://github.com/deannabosschert/Matcher/wiki/Peer-reviews)
 * [Issues](https://github.com/deannabosschert/Matcher/wiki/Issues)
