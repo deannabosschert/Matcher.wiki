@@ -1,2 +1,2 @@
 # Logboek
-## Week 1 
+Pas van toepassing vanaf het teamdeel!
