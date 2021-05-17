@@ -2,8 +2,6 @@
 bron: F. (2016). Online Dating. Online Dating. https://drive.google.com/file/d/1tqPqvQ7Bz6laP8iokPjxkvLk_Y8pAztx/view
 
 
-RESEARCH
-
 ## General
 Algorithms on dating sites will provide an easy first step most people wouldn’t just take in real life. However, they won’t guarantee a happily ever-after.
 
