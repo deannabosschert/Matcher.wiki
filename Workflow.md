@@ -20,7 +20,7 @@ Voor m'n to-do's gebruik ik eigenlijk geen template aangezien ik ze zo kort moge
 Ik heb labels gebruikt om overzicht te creëren betreft wat voor soorten taken ik heb; zo kan ik ook m'n planning hierop aan laten sluiten.     
 Ik doe bijvoorbeeld het liefst documentatietaken achter elkaar, of codeertaken achter elkaar. Ik heb nogal wat moeite om van focus te switchen dus dit helpt wel met prioriteren.
 
-![screenshot of my assigned labels](https://github.com/deannabosschert/Matcher/blob/main/public/assets/img/documentation/labels.png)
+![screenshot of my assigned labels](https://github.com/deannabosschert/Matcher/blob/main/public/assets/img/documentation/issue_labels.png)
 
 ### Milestones
 Deze assignment bestond uit een deel 'werken met enquêtedata', en een deel 'werken met conceptdata'.     
