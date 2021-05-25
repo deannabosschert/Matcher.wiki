@@ -15,7 +15,7 @@
 - [ ] Issues/wiki page for all code conventions/commit strategies/branch troep
 - [ ] ESLint file for formatting & code consistency
 - [ ] Favicon
-- [✅] Update Heroku
+- [x] Update Heroku
 - [ ] Add research?
 - [ ] Refactoren van code (vind ik leuk) (vind ik ook wel leuk)
 Password hashing (heb ik al)
