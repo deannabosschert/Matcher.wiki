@@ -12,6 +12,7 @@
 
 ## &#128467; Logboek
 * [Procesverslag](https://github.com/deannabosschert/Matcher/wiki/Logboek)
+* [Meetings](https://github.com/deannabosschert/Matcher/wiki/Meeting)
 
 ## &#9881;&#128221; Documentatie
 * [Node.js](https://github.com/deannabosschert/Matcher/wiki/Node)
