@@ -2,17 +2,34 @@
 
 ## 25-05-21  
 ### TODO  
+
 - [ ] Remove Leaflet JS and CSS from head on unneeded pages like "/home" and "login".
-- [ ] Improve input accesibility registration-page (display:none instead of visibility)
+- [ ] Improve input accessibility registration-page (display:none instead of visibility)
 - [ ] Implement build-scripts (gzip, auto-prefixer, babel etc.)
 - [ ] CSS to SCSS (+ map)
 - [ ] Proper error-handling (not only for registration-page)
-- [ ] PWA (+ improve accessibility, render-blocking etc)
+- [ ] PWA (+ improve accessibility, render-blocking etc) (alleen maar gedaan op stage lmao)
 - [ ] Working with states (empty, loading etc)
 - [ ] Images (minify?)
-- [ ] Profile Delete
+- [ ] Profile Delete feature (heb ik al)
 - [ ] Issues/wiki page for all code conventions/commit strategies/branch troep
 - [ ] ESLint file for formatting & code consistency
 - [ ] Favicon
-- [ ] Update Heroku
+- [✅] Update Heroku
 - [ ] Add research?
+- [ ] Refactoren van code (vind ik leuk) (vind ik ook wel leuk)
+Password hashing (heb ik al)
+- [ ] Implement AJAX to check login credentials before submitting
+- [ ] Images opslaan op de server als base64
+
+### Code constinstency
+Arrow-functions
+Ternary operators when I can because they look great. 
+Never using loops like for() and forEach() and always using .map(), .filter() and .reduce().
+Always using const and let never var, arrays and objects are always const since they can be mutated the right way.
+Try not to use global variables
+Try to always use true and false, never falsey or truey values.
+2 spaces/no tabs. ESLint always on strict.
+“No” semicolons
+camelCase variable names, filenames and functionnames
+
