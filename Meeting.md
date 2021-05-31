@@ -22,14 +22,14 @@ Password hashing (heb ik al)
 - [ ] Implement AJAX to check login credentials before submitting
 - [ ] Images opslaan op de server als base64
 
-### Code constinstency
-Arrow-functions
-Ternary operators when I can because they look great. 
-Never using loops like for() and forEach() and always using .map(), .filter() and .reduce().
-Always using const and let never var, arrays and objects are always const since they can be mutated the right way.
-Try not to use global variables
-Try to always use true and false, never falsey or truey values.
-2 spaces/no tabs. ESLint always on strict.
-“No” semicolons
-camelCase variable names, filenames and functionnames
+### Code constinstency  
+Arrow-functions  
+Ternary operators when I can because they look great.   
+Never using loops like for() and forEach() and always using .map(), .filter() and .reduce().  
+Always using const and let never var, arrays and objects are always const since they can be mutated the right way.  
+Try not to use global variables  
+Try to always use true and false, never falsey or truey values.  
+2 spaces/no tabs. ESLint always on strict.  
+“No” semicolons  
+camelCase variable names, filenames and functionnames  
 
