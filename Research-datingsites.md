@@ -1,4 +1,11 @@
 # RESEARCH
+Ik schrijf wel vaker in het Nederlands en Engels door elkaar, maar ik vond het voor dit artikel toepasselijker om de takeaways volledig in het Engels samen te vatten.
+
+TL;DR
+- Te veel matches laat de user interesse verliezen   
+- Te weinig % match met een andere user sparkt ook vraagtekens; is dit dan ook nodig om weer te geven?     
+- Denk goed na over welke informatie relevant is voor het profiel    
+
 bron: F. (2016). Online Dating. Online Dating. https://drive.google.com/file/d/1tqPqvQ7Bz6laP8iokPjxkvLk_Y8pAztx/view
 
 
