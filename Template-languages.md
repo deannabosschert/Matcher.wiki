@@ -35,6 +35,13 @@ Het maakt gebruik van twee dingen; tags en outputs.
 {% endif %}
 ```
 
+# Handlebars
+> Minimal templating on steroids. It uses a template and an input object to generate HTML or other text formats. Handlebars templates look like regular text with embedded Handlebars expressions.
+
+
+Het maakt gebruik van `{}`-expressions en block-helpers.
+
+
 ```hbs
 <!-- Include Handlebars from a CDN -->
 <script src="https://cdn.jsdelivr.net/npm/handlebars@latest/dist/handlebars.js"></script>
@@ -45,10 +52,3 @@ Het maakt gebruik van twee dingen; tags en outputs.
   console.log(template({ doesWhat: "rocks!" }));
 </script>
 ```
-
-
-# Handlebars
-> Minimal templating on steroids. It uses a template and an input object to generate HTML or other text formats. Handlebars templates look like regular text with embedded Handlebars expressions.
-
-
-Het maakt gebruik van `{}`-expressions en block-helpers.
