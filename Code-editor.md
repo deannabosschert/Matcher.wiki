@@ -9,13 +9,28 @@ Het is alleen spijtig dat ik daar niet erg veel van herinner en er ook niet veel
 
 # Brackets
 Ooit, in het jaar 2016, begon ik aan CMD.
-Hier kregen we toentertijd nog Brackets aangeraden
+Hier kregen we toentertijd nog Brackets aangeraden.
+
+Lekker basic, hier heb ik nog tot 2017/18 mee gedaan.
 
 ![screenshot of brackets editor](https://www.omgubuntu.co.uk/wp-content/uploads/2017/07/brackets-for-linux.jpg)
 
 # Atom
+Uiteindelijk ben ik overgegaan op Atom op aanraden van klasgenoten; het fijne hieraan vond ik vooral dat ik snel commits kon maken & pushen naar GitHub. Via CLI was ook geen probleem, maar een GUI voelt toch wat lekkerder.
+
+Hier heb ik niet veel gecustomized.
+
+![atom code editor](https://upload.wikimedia.org/wikipedia/commons/5/5f/Atom_screenshot_v1.41.0.png)
 
 # IntellJ Idea
+Intellj heb ik twee jaar geleden al eens installed maar vervolgens niet veel mee gedaan omdat de learning curve wat hoger voelde en ik daar niet voldoende tijd in kon steken. Tijdens mijn stage heb ik het nogmaals een kans gegeven.
+
+Aangezien het een IDE is (Integrated development environment) zitten er veel intelligente en geautomatiseerde opties/processen in, maar aangezien ik soms moeite heb met de vertrouwde editor loslaten als het niet nodig is, ben ik na een maand weer teruggegaan naar VSC.
 
 # Visual Studio Code
+VSC is zo ongeveer alles wat je wil hebben.
+
+Ik heb er een handje van om dingen asap paars of roze te maken, dus ik open vast met m'n godawful thema's.
+
+De roze heb ik zeker een paar maanden gehad, en de pastel heb ik nu zo'n 3 weken. Heerlijk.
 
