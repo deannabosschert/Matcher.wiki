@@ -14,6 +14,7 @@
 
 ## &#9881;&#128221; Documentatie
 * [Node.js](https://github.com/deannabosschert/Matcher/wiki/Node)
+* [Code editor](https://github.com/deannabosschert/Matcher/wiki/Code-editor)
 * [Techstack](https://github.com/deannabosschert/Matcher/wiki/Techstack)
 
 ## 📈 Evaluatie
