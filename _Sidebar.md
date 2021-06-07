@@ -8,7 +8,6 @@
 * [Code conventions](https://github.com/deannabosschert/Matcher/wiki/Code-conventions)
 * [Code reviews](https://github.com/deannabosschert/Matcher/wiki/Code-reviews)
 * [Issues](https://github.com/deannabosschert/Matcher/wiki/Issues)
-* [Presentaties](https://github.com/deannabosschert/Matcher/wiki/Presentaties)
 
 ## &#128467; Logboek
 * [Procesverslag](https://github.com/deannabosschert/Matcher/wiki/Logboek)
