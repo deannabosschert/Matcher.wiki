@@ -1,17 +1,20 @@
 ## [🏠  Home](https://github.com/deannabosschert/Matcher/wiki)
 
-## &#128203; Project
+## 💡 Concept
 * [Concept](https://github.com/deannabosschert/Matcher/wiki/Concept)
-* [Job stories](https://github.com/deannabosschert/Matcher/wiki/Concept)
+* [Job stories](https://github.com/deannabosschert/Matcher/wiki/Job-stories)
 * [User Requirement List](https://github.com/deannabosschert/Matcher/wiki/User-Requirement-List)
-* [Workflow](https://github.com/deannabosschert/Matcher/wiki/Workflow)
-* [Code conventions](https://github.com/deannabosschert/Matcher/wiki/Code-conventions)
-* [Code reviews](https://github.com/deannabosschert/Matcher/wiki/Code-reviews)
-* [Issues](https://github.com/deannabosschert/Matcher/wiki/Issues)
+* [Wireframes](https://github.com/deannabosschert/Matcher/wiki/Wireframes)
+* [Design](https://github.com/deannabosschert/Matcher/wiki/Design)
 
 ## 🤔 Research
 * [Online dating](https://github.com/deannabosschert/Matcher/wiki/Research-online-dating)
 * [Datingsites](https://github.com/deannabosschert/Matcher/wiki/Research-datingsites)
+
+## &#128203; Project
+* [Workflow](https://github.com/deannabosschert/Matcher/wiki/Workflow)
+* [Code conventions](https://github.com/deannabosschert/Matcher/wiki/Code-conventions)
+* [Code reviews](https://github.com/deannabosschert/Matcher/wiki/Code-reviews)
 
 ## &#128467; Logboek
 * [Meetings](https://github.com/deannabosschert/Matcher/wiki/Meeting)
