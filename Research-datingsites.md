@@ -36,7 +36,7 @@ Je swiped ook links of rechts en liked zo een ander. Je kunt ten opzichte van Ti
 ## Parship
 Parship maakt gebruik van matching op basis van een uitgebreide persoonlijkheidstest. Op basis van deze antwoorden wordt dan weer een partnerpersoonlijkheid opgesteld waarmee dan andere profielen worden gezocht die bij jou zouden passen. Je wordt dus gematched door Parship zelf, krijgt partnervoorstellen en gaat dus niet zelf op zoek naar andere profielen. 
 
-<img src="https://www.datingsitekiezen.nl/wp-content/uploads/2015/08/parship-mobile-app.jpghttps://www.datingsitekiezen.nl/wp-content/uploads/2015/08/parship-mobile-app.jpg">
+<img src="https://www.datingsitekiezen.nl/wp-content/uploads/2015/08/parship-mobile-app.jpg" width="700">
 
 
 
