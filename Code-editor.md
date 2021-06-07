@@ -34,7 +34,7 @@ Ik heb er een handje van om dingen asap paars of roze te maken, dus ik open vast
 
 De roze heb ik zeker een paar maanden gehad, en de pastel heb ik nu zo'n 3 weken. Heerlijk.
 
-<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/codesnippets/client_functions.png" alt="screenshot of some client-side functions in my previous VSC theme" height=530 style="margin-right: 2rem;">
+<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/codesnippets/client_functions.png" alt="screenshot of some client-side functions in my previous VSC theme" height=530 style="margin-right: 15px;">
 
 <img src="https://github.com/deannabosschert/Matcher/blob/main/src/code-editor/current.png" alt="screenshot of this page in my current VSC theme" width=700>
 
