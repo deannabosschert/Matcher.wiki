@@ -1,5 +1,21 @@
-Individueel
+# Individueel
+Mijn databasestructuur is als volgt; er wordt gebruik gemaakt van één tabel waarin de gegevens van de users worden opgeslagen.
+De wachtwoorden worden gehasht met bcrypt.
 
+```json
+{
+  "_id": {
+    "$oid": "60a5047cada9f400045d1a91"
+  },
+  "username": "Hans",
+  "email": "hans@hans.com",
+  "hash": "$2b$10$pv6ZObNlWHhpECS1LtV8l.NzCM1/U/.VbmfHrD5ARD7OnyWy1Frna",
+  "description": "Ik ben Hans???",
+  "age": "Hoi",
+  "location": ":-)",
+  "avatar": ""
+}
+```
 
 
 # Team 
