@@ -14,6 +14,9 @@
 ## &#128203; Project
 * [Workflow](https://github.com/deannabosschert/Matcher/wiki/Workflow)
 * [Version control](https://github.com/deannabosschert/Matcher/wiki/Version-control)
+* [Command line](https://github.com/deannabosschert/Matcher/wiki/Command-line)
+* [Linters](https://github.com/deannabosschert/Matcher/wiki/Linters)
+* [Deployment](https://github.com/deannabosschert/Matcher/wiki/Deployment)
 * [Code conventions](https://github.com/deannabosschert/Matcher/wiki/Code-conventions)
 * [Code reviews](https://github.com/deannabosschert/Matcher/wiki/Code-reviews)
 
