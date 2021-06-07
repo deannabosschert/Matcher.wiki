@@ -2,12 +2,15 @@
 
 ## &#128203; Project
 * [Concept](https://github.com/deannabosschert/Matcher/wiki/Concept)
-* [Research](https://github.com/deannabosschert/Matcher/wiki/Research-datingsites)
-* [User requirement list](https://github.com/deannabosschert/Matcher/wiki/User-Requirement-List)
 * [Workflow](https://github.com/deannabosschert/Matcher/wiki/Workflow)
 * [Code conventions](https://github.com/deannabosschert/Matcher/wiki/Code-conventions)
 * [Code reviews](https://github.com/deannabosschert/Matcher/wiki/Code-reviews)
 * [Issues](https://github.com/deannabosschert/Matcher/wiki/Issues)
+
+## 🤔 Research
+* [User Requirement List](https://github.com/deannabosschert/Matcher/wiki/User-Requirement-List)
+* [Online dating](https://github.com/deannabosschert/Matcher/wiki/Research-online-dating)
+* [Datingsites](https://github.com/deannabosschert/Matcher/wiki/Research-datingsites)
 
 ## &#128467; Logboek
 * [Meetings](https://github.com/deannabosschert/Matcher/wiki/Meeting)
