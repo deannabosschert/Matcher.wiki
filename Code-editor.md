@@ -38,3 +38,13 @@ De roze heb ik zeker een paar maanden gehad, en de pastel heb ik nu zo'n 3 weken
 
 <img src="https://github.com/deannabosschert/Matcher/blob/main/src/code-editor/current.png" alt="screenshot of this page in my current VSC theme" width=700>
 
+## Plugins
+In VSC gebruik ik een paar nuttige features/plugins:
+
+#### Linter
+Ik gebruik 'm niet superstrict aangezien ik daar alleen maar ruzie mee krijg, maar een beetje ESlint is goed.
+
+#### GitHub
+Ik heb m'n editor zo ingesteld dat eer 
+
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/code-editor/CleanShot%202021-06-07%20at%2019.34.14%402x.png" alt="screenshot of commits in vsc" height="400">
