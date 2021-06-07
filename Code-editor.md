@@ -34,3 +34,6 @@ Ik heb er een handje van om dingen asap paars of roze te maken, dus ik open vast
 
 De roze heb ik zeker een paar maanden gehad, en de pastel heb ik nu zo'n 3 weken. Heerlijk.
 
+
+![previous theme](https://github.com/deannabosschert/real-time-web-2021/raw/main/public/assets/img/documentation/codesnippets/client_functions.png)
+
