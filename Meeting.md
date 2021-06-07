@@ -1,6 +1,13 @@
 # Meetings  
 
+We hebben (naast de meetings in het kanaal van Team 5), online teammeetings met ons Dream Team gehad op de volgende data:
+- 16-04-2021 bespreken aanpak
+- 11-05-2021 plan concreet maken
+- 25-05-2021 featureverdeling
+
 ## 25-05-21  
+Uit deze meeting is onderstaand takenlijstje voortgekomen.
+
 ### TODO  
 
 - [ ] Remove Leaflet JS and CSS from head on unneeded pages like "/home" and "login".
@@ -23,13 +30,13 @@ Password hashing (heb ik al)
 - [ ] Images opslaan op de server als base64
 
 ### Code constinstency  
-Arrow-functions  
-Ternary operators when I can because they look great.   
-Never using loops like for() and forEach() and always using .map(), .filter() and .reduce().  
-Always using const and let never var, arrays and objects are always const since they can be mutated the right way.  
-Try not to use global variables  
-Try to always use true and false, never falsey or truey values.  
-2 spaces/no tabs. ESLint always on strict.  
-“No” semicolons  
-camelCase variable names, filenames and functionnames  
+* Arrow-functions  
+* Ternary operators when I can because they look great.   
+* Never using loops like for() and forEach() and always using .map(), .filter() and .reduce().  
+* Always using const and let never var, arrays and objects are always const since they can be mutated the right way.  
+* Try not to use global variables  
+* Try to always use true and false, never falsey or truey values.  
+* 2 spaces/no tabs. ESLint always on strict.  
+* “No” semicolons  
+* camelCase variable names, filenames and functionnames  
 
