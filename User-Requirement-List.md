@@ -1,4 +1,5 @@
-URL
+Een korte en daarna verder uitgewerkte brainstorm betreft de gewenste functionaliteiten in een datingapp.
+
 # Algemeen
 (De gebruiker moet:)
 * Kunnen inloggen - Must have
