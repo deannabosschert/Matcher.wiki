@@ -15,7 +15,6 @@
 ## &#9881;&#128221; Tech
 * [Code editor](https://github.com/deannabosschert/Matcher/wiki/Code-editor)
 * [Techstack](https://github.com/deannabosschert/Matcher/wiki/Techstack)
-* [Node.js](https://github.com/deannabosschert/Matcher/wiki/Node)
 * [Templating language(s)](https://github.com/deannabosschert/Matcher/wiki/Template-languages)
 
 ## 📈 Evaluatie
