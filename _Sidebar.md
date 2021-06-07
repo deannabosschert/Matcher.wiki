@@ -16,6 +16,8 @@
 * [Code editor](https://github.com/deannabosschert/Matcher/wiki/Code-editor)
 * [Techstack](https://github.com/deannabosschert/Matcher/wiki/Techstack)
 * [Templating language(s)](https://github.com/deannabosschert/Matcher/wiki/Template-languages)
+* [Database](https://github.com/deannabosschert/Matcher/wiki/Database)
+
 
 ## 📈 Evaluatie
 * [Evaluatie](https://github.com/deannabosschert/Matcher/wiki/Evaluatie)
