@@ -13,6 +13,7 @@
 
 ## &#128203; Project
 * [Workflow](https://github.com/deannabosschert/Matcher/wiki/Workflow)
+* [Version control](https://github.com/deannabosschert/Matcher/wiki/Version-control)
 * [Code conventions](https://github.com/deannabosschert/Matcher/wiki/Code-conventions)
 * [Code reviews](https://github.com/deannabosschert/Matcher/wiki/Code-reviews)
 
