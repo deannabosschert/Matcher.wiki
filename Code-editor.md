@@ -45,6 +45,21 @@ In VSC gebruik ik een paar nuttige features/plugins:
 Ik gebruik 'm niet superstrict aangezien ik daar alleen maar ruzie mee krijg, maar een beetje ESlint is goed.
 
 #### GitHub
-Ik heb m'n editor zo ingesteld dat eer 
+Ik heb m'n editor zo ingesteld dat ik vanuit daar kan commiten naar GitLab of GitHub.
 
-<img src="https://github.com/deannabosschert/Matcher/blob/main/src/code-editor/CleanShot%202021-06-07%20at%2019.34.14%402x.png" alt="screenshot of commits in vsc" height="400">
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/code-editor/git.png" alt="screenshot of commits in vsc" height="400">
+
+#### Branches
+In VSC kun je ook branches verkennen en/of een nieuwe aanmaken
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/code-editor/branches.png" alt="screenshot of branches in vsc" width="600">
+
+
+#### Terminal
+Per project kan ik ook een nieuwe terminal-app openen
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/code-editor/terminal.png" alt="screenshot of terminal tab in vsc" width="600">
+
+#### Live gaan
+Met deze plugin kunnen mensen live meekijken met wat je aan het doen bent in de editor
+
+#### Live share
+Met deze plugin kun je samenwerken in jouw of andermans editor. Terminal is ook optional.
