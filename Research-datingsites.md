@@ -1,4 +1,4 @@
-# RESEARCH
+# Research online dating
 Ik schrijf wel vaker in het Nederlands en Engels door elkaar, maar ik vond het voor dit artikel toepasselijker om de takeaways volledig in het Engels samen te vatten.
 
 TL;DR
@@ -111,5 +111,13 @@ Does this also mean they don’t want to date someone they only match, let’s s
 
 
 
+# Datingsites
 
+## Tinder
+<img src="https://www.datingappkiezen.nl/wp-content/uploads/2019/09/tinder-dating-app-752x322.jpg" alt="screenshot of dating site tinder" width="700">
 
+## Bumble
+<img src="https://www.datingappkiezen.nl/wp-content/uploads/2019/09/tinder-dating-app-752x322.jpg" alt="screenshot of dating site tinder" width="700">
+
+## Inner Circle
+<img src="https://www.datingappkiezen.nl/wp-content/uploads/2019/09/tinder-dating-app-752x322.jpg" alt="screenshot of dating site tinder" width="700">
