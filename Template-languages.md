@@ -9,7 +9,7 @@ Het staat voor Embedded Javascript Scripting.
 
 Het maakt gebruik van de basic HTML/JS syntax in combinatie met `<% %>`- template tags
 
-```html
+```ejs
 let ejs = require('ejs');
 let people = ['geddy', 'neil', 'alex'];
 let html = ejs.render('<%= people.join(", "); %>', {people: people});
@@ -24,7 +24,7 @@ Het maakt gebruik van twee dingen; tags en outputs.
 - Tags. A tag consists of a tag name and optional arguments wrapped between {% and %}.
 - Outputs. An output consists of a value and a list of filters, which is optional, wrapped between {{ and }}.
 
-```html
+```liquid
 {{ username | append: ", welcome to LiquidJS!" | capitalize }}
 {% assign foo = "FOO" %}
 
@@ -35,7 +35,7 @@ Het maakt gebruik van twee dingen; tags en outputs.
 {% endif %}
 ```
 
-```html
+```hbs
 <!-- Include Handlebars from a CDN -->
 <script src="https://cdn.jsdelivr.net/npm/handlebars@latest/dist/handlebars.js"></script>
 <script>
