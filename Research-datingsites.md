@@ -116,8 +116,13 @@ Does this also mean they don’t want to date someone they only match, let’s s
 ## Tinder
 <img src="https://www.datingappkiezen.nl/wp-content/uploads/2019/09/tinder-dating-app-752x322.jpg" alt="screenshot of dating site tinder" width="700">
 
+Tinder is tegenwoordig een van de meest bekende dating-apps.
+Je krijgt een foto van iemand te zien, een set foto's zodra je erop klikt, en kunt diens 'bio' lezen voor meer informatie.
+Op basis van deze informatie kies je en swipe je links 
+
 ## Bumble
-<img src="https://www.datingappkiezen.nl/wp-content/uploads/2019/09/tinder-dating-app-752x322.jpg" alt="screenshot of dating site tinder" width="700">
+<img src="https://cdn.adformatie.nl/2021-01/bumble.0.jpg" alt="screenshot of dating site bumble" width="700">
 
 ## Inner Circle
-<img src="https://www.datingappkiezen.nl/wp-content/uploads/2019/09/tinder-dating-app-752x322.jpg" alt="screenshot of dating site tinder" width="700">
+<img src="https://www.techgirl.nl/wp-content/uploads/2020/02/inner_circle.jpg" alt="screenshot of dating site inner circle" width="700">
+
