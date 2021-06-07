@@ -42,7 +42,13 @@ De roze heb ik zeker een paar maanden gehad, en de pastel heb ik nu zo'n 3 weken
 In VSC gebruik ik een paar nuttige features/plugins:
 
 #### Linter
-Ik gebruik 'm niet superstrict aangezien ik daar alleen maar ruzie mee krijg, maar een beetje ESlint is goed.
+Ik gebruik 'm niet superstrict aangezien ik daar alleen maar ruzie mee krijg, maar een beetje ESlint-ding is goed.
+
+#### Prettier
+Qua formatter gebruik ik eigenlijk hetgeen ik voor de taal geinstalled heb; dit is meestal Beautify.
+
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/code-editor/prettier.png" alt="screenshot of commits in vsc" width="650">
+
 
 #### GitHub
 Ik heb m'n editor zo ingesteld dat ik vanuit daar kan commiten naar GitLab of GitHub.
