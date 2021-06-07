@@ -63,3 +63,16 @@ Met deze plugin kunnen mensen live meekijken met wat je aan het doen bent in de 
 
 #### Live share
 Met deze plugin kun je samenwerken in jouw of andermans editor. Terminal is ook optional.
+
+--- 
+### Op aanraden van Daniel
+#### File icons
+Ik had dit in IntellJ Idea wel, maar blijkbaar vergeten bij VSC te doen.
+Hiermee wordt het bestandstype van je file als icon voor de bestandsnaam weergeven.
+
+#### Visual Studio IntelliCode
+'The Visual Studio IntelliCode extension provides AI-assisted development features for Python, TypeScript/JavaScript and Java developers in Visual Studio Code, with insights based on understanding your code context combined with machine learning.'
+
+Deze moet ik nog uitproberen!
+
+---
