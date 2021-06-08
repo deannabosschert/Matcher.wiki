@@ -14,7 +14,7 @@ Hier kregen we toentertijd nog Brackets aangeraden.
 Lekker basic, hier heb ik nog tot 2017/18 mee gedaan.
 
 ![screenshot of brackets editor](https://www.omgubuntu.co.uk/wp-content/uploads/2017/07/brackets-for-linux.jpg)
-
+  
 # Atom
 Uiteindelijk ben ik overgegaan op Atom op aanraden van klasgenoten; het fijne hieraan vond ik vooral dat ik snel commits kon maken & pushen naar GitHub. Via CLI was ook geen probleem, maar een GUI voelt toch wat lekkerder.
 
