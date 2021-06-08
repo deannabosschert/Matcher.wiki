@@ -1,9 +1,17 @@
 ## [🏠  Home](https://github.com/deannabosschert/Matcher/wiki)
 
 ## 💡 Concept
+* [User Requirement List](https://github.com/deannabosschert/Matcher/wiki/User-Requirement-List)
+
+#### Individual
 * [Concept](https://github.com/deannabosschert/Matcher/wiki/Concept)
 * [Job stories](https://github.com/deannabosschert/Matcher/wiki/Job-stories)
-* [User Requirement List](https://github.com/deannabosschert/Matcher/wiki/User-Requirement-List)
+* [Wireframes](https://github.com/deannabosschert/Matcher/wiki/Wireframes)
+* [Design](https://github.com/deannabosschert/Matcher/wiki/Design)
+
+#### Team
+* [Concept](https://github.com/deannabosschert/Matcher/wiki/Concept)
+* [Job stories](https://github.com/deannabosschert/Matcher/wiki/Job-stories)
 * [Wireframes](https://github.com/deannabosschert/Matcher/wiki/Wireframes)
 * [Design](https://github.com/deannabosschert/Matcher/wiki/Design)
 
