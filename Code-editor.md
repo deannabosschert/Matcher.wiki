@@ -34,6 +34,51 @@ Ik heb er een handje van om dingen asap paars of roze te maken, dus ik open vast
 
 De roze heb ik zeker een paar maanden gehad, en de pastel heb ik nu zo'n 3 weken. Heerlijk.
 
+<img src="https://github.com/deannabosschert/real-time-web-2021/blob/main/public/assets/img/documentation/codesnippets/client_functions.png" alt="screenshot of some client-side functions in my previous VSC theme" height=530 style="margin-right: 15px;">
 
-![previous theme](https://github.com/deannabosschert/real-time-web-2021/raw/main/public/assets/img/documentation/codesnippets/client_functions.png)
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/code-editor/current.png" alt="screenshot of this page in my current VSC theme" width=700>
 
+## Plugins
+In VSC gebruik ik een paar nuttige features/plugins:
+
+#### Linter
+Ik gebruik 'm niet superstrict aangezien ik daar alleen maar ruzie mee krijg, maar een beetje ESlint-ding is goed.
+
+#### Prettier
+Qua formatter gebruik ik eigenlijk hetgeen ik voor de taal geinstalled heb; dit is meestal Beautify.
+
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/code-editor/prettier.png" alt="screenshot of commits in vsc" width="650">
+
+
+#### GitHub
+Ik heb m'n editor zo ingesteld dat ik vanuit daar kan commiten naar GitLab of GitHub.
+
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/code-editor/git.png" alt="screenshot of commits in vsc" height="400">
+
+#### Branches
+In VSC kun je ook branches verkennen en/of een nieuwe aanmaken
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/code-editor/branches.png" alt="screenshot of branches in vsc" width="600">
+
+
+#### Terminal
+Per project kan ik ook een nieuwe terminal-app openen
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/code-editor/terminal.png" alt="screenshot of terminal tab in vsc" width="600">
+
+#### Live gaan
+Met deze plugin kunnen mensen live meekijken met wat je aan het doen bent in de editor
+
+#### Live share
+Met deze plugin kun je samenwerken in jouw of andermans editor. Terminal is ook optional.
+
+--- 
+### Op aanraden van Daniel
+#### File icons
+Ik had dit in IntellJ Idea wel, maar blijkbaar vergeten bij VSC te doen.
+Hiermee wordt het bestandstype van je file als icon voor de bestandsnaam weergeven.
+
+#### Visual Studio IntelliCode
+'The Visual Studio IntelliCode extension provides AI-assisted development features for Python, TypeScript/JavaScript and Java developers in Visual Studio Code, with insights based on understanding your code context combined with machine learning.'
+
+Deze moet ik nog uitproberen!
+
+---

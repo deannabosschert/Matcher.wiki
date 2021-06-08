@@ -1,21 +1,34 @@
 ## [🏠  Home](https://github.com/deannabosschert/Matcher/wiki)
 
-## &#128203; Project
+## 💡 Concept
 * [Concept](https://github.com/deannabosschert/Matcher/wiki/Concept)
-* [Research](https://github.com/deannabosschert/Matcher/wiki/Research-datingsites)
-* [User requirement list](https://github.com/deannabosschert/Matcher/wiki/User-Requirement-List)
+* [Job stories](https://github.com/deannabosschert/Matcher/wiki/Job-stories)
+* [User Requirement List](https://github.com/deannabosschert/Matcher/wiki/User-Requirement-List)
+* [Wireframes](https://github.com/deannabosschert/Matcher/wiki/Wireframes)
+* [Design](https://github.com/deannabosschert/Matcher/wiki/Design)
+
+## 🤔 Research
+* [Online dating](https://github.com/deannabosschert/Matcher/wiki/Research-online-dating)
+* [Datingsites](https://github.com/deannabosschert/Matcher/wiki/Research-datingsites)
+
+## &#128203; Project
 * [Workflow](https://github.com/deannabosschert/Matcher/wiki/Workflow)
+* [Version control](https://github.com/deannabosschert/Matcher/wiki/Version-control)
+* [Command line](https://github.com/deannabosschert/Matcher/wiki/Command-line)
+* [Linters](https://github.com/deannabosschert/Matcher/wiki/Linters)
+* [Deployment](https://github.com/deannabosschert/Matcher/wiki/Deployment)
 * [Code conventions](https://github.com/deannabosschert/Matcher/wiki/Code-conventions)
 * [Code reviews](https://github.com/deannabosschert/Matcher/wiki/Code-reviews)
-* [Issues](https://github.com/deannabosschert/Matcher/wiki/Issues)
 
 ## &#128467; Logboek
 * [Meetings](https://github.com/deannabosschert/Matcher/wiki/Meeting)
 
-## &#9881;&#128221; Documentatie
-* [Node.js](https://github.com/deannabosschert/Matcher/wiki/Node)
+## &#9881;&#128221; Tech
 * [Code editor](https://github.com/deannabosschert/Matcher/wiki/Code-editor)
 * [Techstack](https://github.com/deannabosschert/Matcher/wiki/Techstack)
+* [Templating language(s)](https://github.com/deannabosschert/Matcher/wiki/Template-languages)
+* [Database](https://github.com/deannabosschert/Matcher/wiki/Database)
+
 
 ## 📈 Evaluatie
 * [Evaluatie](https://github.com/deannabosschert/Matcher/wiki/Evaluatie)
