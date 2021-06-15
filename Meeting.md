@@ -11,22 +11,22 @@ Uit deze meeting is onderstaand takenlijstje voortgekomen.
 ### TODO  
 
 - [ ] Remove Leaflet JS and CSS from head on unneeded pages like "/home" and "login".
-- [ ] Improve input accessibility registration-page (display:none instead of visibility)
-- [ ] Implement build-scripts (gzip, auto-prefixer, babel etc.)
-- [ ] CSS to SCSS (+ map)
+- [x] Improve input accessibility registration-page (display:none instead of visibility)
+- [x] Implement build-scripts (gzip, auto-prefixer, babel etc.)
+- [x] CSS to SCSS (+ map)
 - [ ] Proper error-handling (not only for registration-page)
-- [ ] PWA (+ improve accessibility, render-blocking etc) (alleen maar gedaan op stage lmao)
+- [x] PWA (+ improve accessibility, render-blocking etc) (alleen maar gedaan op stage lmao)
 - [ ] Working with states (empty, loading etc)
 - [ ] Images (minify?)
 - [ ] Profile Delete feature (heb ik al)
-- [ ] Issues/wiki page for all code conventions/commit strategies/branch troep
-- [ ] ESLint file for formatting & code consistency
-- [ ] Favicon
+- [x] Issues/wiki page for all code conventions/commit strategies/branch troep
+- [x] ESLint file for formatting & code consistency
+- [x] Favicon
 - [x] Update Heroku
-- [ ] Add research?
+- [x] Add research?
 - [ ] Refactoren van code (vind ik leuk) (vind ik ook wel leuk)
 Password hashing (heb ik al)
-- [ ] Implement AJAX to check login credentials before submitting
+- [x] Implement AJAX to check login credentials before submitting
 - [ ] Images opslaan op de server als base64
 
 ### Code constinstency  
