@@ -52,3 +52,42 @@ Het maakt gebruik van `{}`-expressions en block-helpers.
   console.log(template({ doesWhat: "rocks!" }));
 </script>
 ```
+
+
+## Handlebars #2
+> src: reiniervanlimpt
+### handlebars templating
+[package](https://www.npmjs.com/package/handlebars)
+I am using Handlebars as my templating engine, this is used to display dynamic data as well as render some blocks conditionally or as a partial.
+Partials of my application are:
+* Header
+* Login Form
+* Footer
+these are loaded into my HTML(HBS) files using `{{> header}}` `{{> loginform}}` `{{> footer}}`
+
+Ive also found out that i can use handlebars helpers to improve the conditional rendering of my data based on which data is present in the object, for example:
+I can pass a ifEquals helper as a parameter in the res.render function which allows me to check for states passed from the server/session.
+
+
+```javascript
+helpers: {
+            ifEquals: function(arg1, arg2, options) {
+              return (arg1 == arg2) ? options.fn(this) : options.inverse(this)
+            }
+          },
+activePage: req.session.currentPage,
+
+```
+
+> I can use this helper to pass a state such as `session.currentpage` to add a highlight to the page navigation:
+> `<a {{#ifEquals currentpage "mymatches"}} class=active {{/ifEquals}} href="/matches">`
+> This adds a class (active) to the navigation item if whats stored in currentpage equals to "mymatches"
+> i can also use it to render a select dropdown to set the select value upon rendering like:
+
+```javascript
+<select>
+    <option {{#ifEquals cuisine "chinese"}} selected {{/ifEquals}} value="chinese">Chinese</option>
+    <option {{#ifEquals cuisine "italian"}} selected {{/ifEquals}} value="italian">Italian</option>
+</select>
+```
+
