@@ -1,5 +1,5 @@
 # Concept
-I'm making a site that matches people by their preference of which place they want to travel to.
+This is a site that matches people by their preference of which place they want to travel to.
 People will tell me where they want to go and who they want to go with.
 I then show them people that want to go to that same area with them! A great way to match them by having them add a lat/long, enter a country or throwing a dart on a map.
 I love to travel myself so this would be a fun thing to make as well.
