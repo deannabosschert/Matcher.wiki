@@ -1,4 +1,4 @@
-Voor dit project ben ik niet bepaald losgegaan op design maar heb ik het gehouden op 'keep it simple'.
+Voor dit project ben ik niet bepaald losgegaan op design maar heb ik het gehouden op 'keep it simple' zodat het nog een beetje lekker matcht met een tweedejaarsproject.
 # Inloggen
 
 ### Versie 1
