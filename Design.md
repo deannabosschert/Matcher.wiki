@@ -1,4 +1,4 @@
-Voor dit project ben ik niet bepaald losgegaan op design maar heb ik het gehouden op 'keep it simple' zodat het nog een beetje lekker matcht met een tweedejaarsproject.
+Voor dit project ben ik niet bepaald losgegaan op design maar heb ik het gehouden op 'keep it simple' zodat het nog een beetje lekker matcht met een tweedejaarsproject. Ja, het is dus lelijk 🤠
 
 # Wireflow
 <img src="https://github.com/deannabosschert/Matcher/blob/main/src/img/documentation/individual_assignment/wireflow.jpg" alt="wireflow of design" width="1000" height="275">
