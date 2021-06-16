@@ -29,15 +29,15 @@
 * [Code conventions](https://github.com/deannabosschert/Matcher/wiki/Code-conventions)
 <!-- * [Code reviews](https://github.com/deannabosschert/Matcher/wiki/Code-reviews) -->
 
-## &#128467; Logboek
-* [Meetings](https://github.com/deannabosschert/Matcher/wiki/Meeting)
-
 ## &#9881;&#128221; Tech
 * [Code editor](https://github.com/deannabosschert/Matcher/wiki/Code-editor)
 * [Techstack](https://github.com/deannabosschert/Matcher/wiki/Techstack)
 * [Templating language(s)](https://github.com/deannabosschert/Matcher/wiki/Template-languages)
+* [AJAX](https://github.com/deannabosschert/Matcher/wiki/AJAX)
 * [Database](https://github.com/deannabosschert/Matcher/wiki/Database)
 
+## &#128467; Logboek
+* [Meetings](https://github.com/deannabosschert/Matcher/wiki/Meeting
 
 ## 📈 Evaluatie
 * [Evaluatie](https://github.com/deannabosschert/Matcher/wiki/Evaluatie)
