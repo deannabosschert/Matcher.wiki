@@ -15,7 +15,7 @@ In deze wiki hebben wij onze werkwijze uitgeschreven en uitgelegd.  Ook hebben w
 * [Job stories](https://github.com/deannabosschert/Matcher/wiki/Job-stories-team)
 * [Wireframes](https://github.com/deannabosschert/Matcher/wiki/Wireframes-team)
 * [Design](https://github.com/deannabosschert/Matcher/wiki/Design-team)
-
+* [Features](https://github.com/deannabosschert/Matcher/wiki/Features-team)
 
 ## 🤔 Research
 * [Online dating](https://github.com/deannabosschert/Matcher/wiki/Research-online-dating)
