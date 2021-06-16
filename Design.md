@@ -1,5 +1,4 @@
 Voor dit project ben ik niet bepaald losgegaan op design maar heb ik het gehouden op 'keep it simple'.
-
 # Inloggen
 
 ### Versie 1
@@ -33,3 +32,9 @@ Voor dit project ben ik niet bepaald losgegaan op design maar heb ik het gehoude
 
 # Profiel bewerken
 <img src="https://github.com/deannabosschert/Matcher/blob/main/src/img/documentation/individual_assignment/wireframes/profiel_edit.jpg" alt="profile edit screen" width="700" height="400">
+
+
+
+
+<img src="https://pbs.twimg.com/media/Evjn3P8XcAAkKn-?format=jpg&name=medium" alt="profile edit screen" width="400" height="250">
+
