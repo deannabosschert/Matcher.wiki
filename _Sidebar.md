@@ -10,10 +10,10 @@
 * [Design](https://github.com/deannabosschert/Matcher/wiki/Design)
 
 #### Team
-* [Concept](https://github.com/deannabosschert/Matcher/wiki/Concept)
-* [Job stories](https://github.com/deannabosschert/Matcher/wiki/Job-stories)
-* [Wireframes](https://github.com/deannabosschert/Matcher/wiki/Wireframes)
-* [Design](https://github.com/deannabosschert/Matcher/wiki/Design)
+* [Concept](https://github.com/deannabosschert/Matcher/wiki/Concept-team)
+* [Job stories](https://github.com/deannabosschert/Matcher/wiki/Job-stories-team)
+* [Wireframes](https://github.com/deannabosschert/Matcher/wiki/Wireframes-team)
+* [Design](https://github.com/deannabosschert/Matcher/wiki/Design-team)
 
 ## 🤔 Research
 * [Online dating](https://github.com/deannabosschert/Matcher/wiki/Research-online-dating)
