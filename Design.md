@@ -33,7 +33,23 @@ Voor dit project ben ik niet bepaald losgegaan op design maar heb ik het gehoude
 # Profiel bewerken
 <img src="https://github.com/deannabosschert/Matcher/blob/main/src/img/documentation/individual_assignment/wireframes/profiel_edit.jpg" alt="profile edit screen" width="700" height="400">
 
+# Home
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/img/documentation/individual_assignment/wireframes/home.jpg" alt="home screen" width="700" height="400">
 
+# Matchen- color picker
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/img/documentation/individual_assignment/wireframes/color.jpg" alt="color picker screen" width="700" height="400">
+
+# Matchen- loading
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/img/documentation/individual_assignment/wireframes/loading.jpg" alt="loading screen" width="700" height="400">
+
+# Matchen- nieuwe match
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/img/documentation/individual_assignment/wireframes/match.jpg" alt="loading screen" width="700" height="400">
+
+# Chat
+<img src="https://github.com/deannabosschert/Matcher/blob/main/src/img/documentation/individual_assignment/wireframes/chat.jpg" alt="chat screen" width="700" height="400">
+
+
+***
 
 
 <img src="https://pbs.twimg.com/media/Evjn3P8XcAAkKn-?format=jpg&name=medium" alt="profile edit screen" width="400" height="250">
