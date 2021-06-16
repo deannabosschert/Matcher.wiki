@@ -37,7 +37,7 @@
 * [Database](https://github.com/deannabosschert/Matcher/wiki/Database)
 
 ## &#128467; Logboek
-* [Meetings](https://github.com/deannabosschert/Matcher/wiki/Meetings)
+* [Meetings](https://github.com/deannabosschert/Matcher/wiki/Meeting)
 
 ## 📈 Evaluatie
 * [Evaluatie](https://github.com/deannabosschert/Matcher/wiki/Evaluatie)
