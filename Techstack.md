@@ -27,3 +27,20 @@ We gebruiken momenteel Heroku om de website mee te hosten.
 ## Database
 We maken gebruik van MongoDB als databasehosting.
 
+
+### express-session
+> src: reiniervanlimpt
+
+[package](https://www.npmjs.com/package/express-session)
+Session allows for the users state to be saved server side, this session is assigned to users in the login part of my application.
+I also use the session to store states of the user or example,
+The user enters a registered state when being redirected to the home page through the registration process 
+```javascript
+req.session.registered = true
+``` 
+> This state is used to render conditional data which in this case is the login screen being shown.
+`{{#if registered}} {{else}} hidden {{/if}}">`
+
+
+
+
