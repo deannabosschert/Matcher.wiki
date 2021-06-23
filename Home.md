@@ -2,6 +2,7 @@ In deze wiki kun je het volgende vinden:
 
 ## &#128203; Project
 Ons concept voor dit project is beschreven en uitgewerkt in de pagina's hieronder.
+
 In deze wiki hebben wij onze werkwijze uitgeschreven en uitgelegd.  Ook hebben we een code reviews gedaan, waarvoor we Pull Requests hebben gereviewd alvorens te mergen.
 
 #### Individual
